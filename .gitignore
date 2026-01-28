@@ -1,0 +1,14 @@
+.*/
+
+/storage
+/training/*/lora-llama2-r8/checkpoint-*/**/*
+
+.bash_logout
+.bashrc
+.gitconfig
+.profile
+.DS_Store
+
+**/__pycache__/
+**/*.pyc
+myenv/**/*
